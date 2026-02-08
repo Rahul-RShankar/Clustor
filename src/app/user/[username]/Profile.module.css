@@ -1,0 +1,153 @@
+.profile {
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+}
+
+.header {
+    display: flex;
+    gap: 3rem;
+    padding: 3rem;
+    align-items: center;
+    margin-bottom: 4rem;
+}
+
+.avatarLarge {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: var(--bg-soft);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 4px solid var(--border);
+}
+
+.avatarLarge img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.headerInfo {
+    flex: 1;
+}
+
+.nameRow {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.25rem;
+}
+
+.nameRow h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+.verified {
+    color: var(--primary);
+}
+
+.username {
+    color: var(--text-soft);
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.bio {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    max-width: 600px;
+}
+
+.meta {
+    display: flex;
+    gap: 2rem;
+}
+
+.metaItem {
+    font-size: 1rem;
+    color: var(--text-soft);
+}
+
+.metaItem strong {
+    color: var(--text);
+    font-size: 1.25rem;
+}
+
+.section {
+    margin-bottom: 4rem;
+}
+
+.section h2 {
+    font-size: 1.75rem;
+    margin-bottom: 2rem;
+}
+
+.projectGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.projectCard {
+    padding: 2rem;
+    transition: transform 0.2s;
+}
+
+.projectCard:hover {
+    transform: scale(1.02);
+}
+
+.projectCard h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.projectCard p {
+    color: var(--text-soft);
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+}
+
+.projectMeta {
+    display: flex;
+    gap: 1rem;
+}
+
+.statusBadge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.25rem 0.75rem;
+    background: var(--bg-soft);
+    border-radius: 99px;
+    text-transform: uppercase;
+    color: var(--primary);
+}
+
+.empty {
+    color: var(--text-soft);
+    font-style: italic;
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem;
+    }
+
+    .nameRow {
+        flex-direction: column;
+    }
+
+    .meta {
+        justify-content: center;
+    }
+
+    .bio {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}

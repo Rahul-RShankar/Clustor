@@ -1,0 +1,33 @@
+.banner {
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-left: 4px solid var(--accent);
+}
+
+.content {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.content h4 {
+    margin-bottom: 0.25rem;
+    color: var(--accent);
+}
+
+.content p {
+    font-size: 0.9rem;
+    color: var(--text-soft);
+}
+
+.stale {
+    background: rgba(244, 63, 94, 0.05);
+}
+
+.healthy {
+    border-left-color: #10b981;
+}
+
+.healthy h4 {
+    color: #10b981;
+}

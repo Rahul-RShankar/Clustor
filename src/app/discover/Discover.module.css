@@ -1,0 +1,166 @@
+.container {
+    padding-bottom: 4rem;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 4rem;
+    padding: 4rem 2rem;
+    background: linear-gradient(135deg, var(--bg-soft) 0%, var(--bg) 100%);
+    border-radius: 24px;
+    border: 1px solid var(--border);
+}
+
+.headerContent h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.headerContent p {
+    color: var(--text-soft);
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 3rem;
+}
+
+.searchBar {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    gap: 0.5rem;
+    background: var(--bg);
+    padding: 0.5rem;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+.searchIcon {
+    color: var(--text-soft);
+    margin-left: 1rem;
+    align-self: center;
+}
+
+.searchBar input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: var(--text);
+    padding: 0.8rem;
+    font-size: 1rem;
+}
+
+.searchBar input:focus {
+    outline: none;
+}
+
+.filters {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    justify-content: center;
+}
+
+.filterBtn {
+    padding: 0.6rem 1.5rem;
+    border-radius: 99px;
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    color: var(--text-soft);
+    font-weight: 600;
+}
+
+.filterBtn.active {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.cardHeader {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+}
+
+.category {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: var(--primary);
+    text-transform: uppercase;
+}
+
+.status {
+    font-size: 0.7rem;
+    padding: 0.2rem 0.6rem;
+    background: var(--border);
+    border-radius: 4px;
+    color: var(--text-soft);
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.card p {
+    color: var(--text-soft);
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+    flex: 1;
+}
+
+.cardFooter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--border);
+    padding-top: 1.5rem;
+}
+
+.owner {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.owner img {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--border);
+}
+
+.owner span {
+    font-size: 0.9rem;
+    color: var(--text);
+}
+
+.stats {
+    display: flex;
+    gap: 1rem;
+    color: var(--text-soft);
+    font-size: 0.85rem;
+}
+
+.stats span {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
